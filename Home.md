@@ -7,19 +7,21 @@ Welcome to the hscore wiki!
 1. Create an Android Studio Project if you don't have one.
 2. Create a library project: FILE->NEW->NEW MODULE->ANDROID LIBRARY
 
-Enter the library name: HSUSA Core Library
-Enter the module name: hscore
-Enter the package name: git.hsusa.core
+Enter the library name: `HSUSA Core Library`
+
+Enter the module name: `hscore`
+
+Enter the package name: `git.hsusa.core`
 
 Other settings are not used by the library package.
 
 3. Navigate with your file explorer to the project directory and open a terminal session in the directory, or just complete this step with your terminal client.
 
 Windows:
-dir
+`dir`
 
 Nix:
-ls
+`ls`
 
 You should see a directory called hscore.
 
@@ -28,12 +30,12 @@ You should see a directory called hscore.
 5. Delete that directory.
 
 Nix:
-rm -rf hscore
+`rm -rf hscore`
 
 6. Import the repository
 
 Nix:
-git clone https://github.com/hypersoft/hscore.git
+`git clone https://github.com/hypersoft/hscore.git`
 
 7. Go back to Android Studio and develop your project with hscore library support, by configuring the module settings for your app.
 
