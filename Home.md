@@ -2,6 +2,8 @@ Welcome to the hscore wiki!
 
 ### Getting Started with Android Studio Development using hscore
 
+[Android Studio v. 2.3.3]
+
 1. Create an Android Studio Project if you don't have one.
 2. Create a library project: FILE->NEW->NEW MODULE->ANDROID LIBRARY
 
