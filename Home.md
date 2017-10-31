@@ -1,0 +1,45 @@
+Welcome to the hscore wiki!
+
+### Getting Started with Android Studio Development using hscore
+
+1. Create an Android Studio Project if you don't have one.
+2. Create a library project: FILE->NEW->NEW MODULE->ANDROID LIBRARY
+
+Enter the library name: HSUSA Core Library
+Enter the module name: hscore
+Enter the package name: git.hsusa.core
+
+Other settings are not used by the library package.
+
+3. Navigate with your file explorer to the project directory and open a terminal session in the directory, or just complete this step with your terminal client.
+
+Windows:
+dir
+
+Nix:
+ls
+
+You should see a directory called hscore.
+
+4. Exit Android Studio.
+
+5. Delete that directory.
+
+Nix:
+rm -rf hscore
+
+6. Import the repository
+
+Nix:
+git clone https://github.com/hypersoft/hscore.git
+
+7. Go back to Android Studio and develop your project with hscore library support, by configuring the module settings for your app.
+
+Open Module Settings [Nix Hotkey: F4]
+Your app should be selected. Click on the dependencies tab.
+On the dependices tab you should see the option to add a dependency [+]. Click on the add dependency option.
+Select module dependency from the menu. Select the hscore module from the module dependency dialog.
+
+Everything should be ready to go at this point.
+
+If you do not see the hscore module listed in the module dependency dialog, and the module is not already in the dependency tab list, you will need to use google search/android-studio-support-resources to learn about configuring modules.
