@@ -1,4 +1,4 @@
-Welcome to the hscore wiki!
+`[welcome to the hscore wiki]`
 
 ### Getting Started with Android Studio Development using hscore
 
