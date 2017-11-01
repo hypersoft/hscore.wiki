@@ -1,5 +1,6 @@
 ### What is it?
 
+![](socket-diagram.png)
 A bare-bones-extensible-out-of-the-box-environmental-plugin-system.
 
 ### Why?
