@@ -17,8 +17,7 @@ separates the interface from the implementation.
 
 Every object has a contract=specification=interface, no matter the language or platform.
 It can be an exercise in futility to construct an interface for every contract. In plugin
-development, you want to focus building the perfect wheel for the road being traveled; so to say:
-doing correctly.
+development, you want to direct your focus _with_ building the perfect wheel for the road being traveled _and_ hazard redundancy in mind; so to say: doing=completing the task correctly.
 
 Whenever you find a repetitive task, you have found a good specimen for implementation. Each plugin
 is like a cog in whatever machinery you happen to be making. To get the most out of your effort,
