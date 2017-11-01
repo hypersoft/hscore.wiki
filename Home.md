@@ -1,5 +1,9 @@
 `[welcome to the hscore wiki]`
 
+### What is HSCORE?
+
+{H}ypersoft {S}ytems {Core} Android Module.
+
 ### Getting Started with Android Studio Development using hscore
 
 `[Android Studio v. 2.3.3]`
