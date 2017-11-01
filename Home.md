@@ -53,6 +53,12 @@ Nix:
 Nix:
 `git clone https://github.com/hypersoft/hscore.git`
 
+if you do not plan on doing any shared development, or recieving any updates with this repository, you should delete the .git directory.
+
+`rm -rf hscore/.git`
+
+If you enable the Android Studio Git plugins, you should be able to pull new code points into your project. Due to the nature of software development, using this feature is likely to break your code. Make sure you are knowledgeable about using git so you can recover your work if needed.
+
 7. Go back to Android Studio and develop your project with hscore library support, by configuring the module settings for your app.
 
 Open Module Settings [Nix Hotkey: F4]
