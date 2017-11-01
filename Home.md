@@ -11,7 +11,7 @@
 * Create serializable components for your applications
 * Maintain backward/forward compatibility using time-proven effective coding techniques
 * Reduce overall project development time
-* Develop a full featured context based logging system with read-back capabilities by using the hscore SmartLog technology
+* Develop a full featured context based logging system with read-back capabilities by using the exemplary hscore SmartLog technology
 
 A better question is what can you not do with the software.
 
