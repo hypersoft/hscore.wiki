@@ -1,3 +1,5 @@
+Topic: `git.hsusa.core.plugin.Plugin`
+
 ### What is it?
 
 ![](socket-diagram.png)
