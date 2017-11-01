@@ -1,8 +1,8 @@
-`[welcome to the hscore wiki]`
+`WELCOME TO THE HSCORE HOME WIKI`
 
 ### What is hscore?
 
-{H}ypersoft {S}ytems {Core} Android Module.
+`H`ypersoft `S`ytems `Core` Android Module.
 
 ### What can I do with hscore?
 
@@ -12,7 +12,7 @@
 
 If you need to run some tests with JSON support, this module can be a workarond for the "android mockable" issue.
 
-### I am not developing for Android, or I don't understand this module theory. Can I use the hscore code elsewhere?
+#### I am not developing for Android, or I don't understand this module theory. Can I use the hscore code elsewhere?
 
 Sure. Use your `java-package-hacking-skills` to obtain a new level of `java-package-hacking-mastery`.
 
