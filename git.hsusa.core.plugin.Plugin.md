@@ -6,3 +6,21 @@ A bare-bones-extensible-out-of-the-box-environmental-plugin-system.
 ### Why?
 
 The world is round. If you wanna get around, you need dependable wheels, or a bad-ass-machine-software-workshop capable of producing infinite forms of transportation.
+
+### Magic Tricks
+
+Effective interface coding, allows you to keep your code up to par with logic flow and platform
+stability. Interfaces provide contracts for the operative methods of your plugins; which
+separates the interface from the implementation.
+
+Every object has a contract=specification=interface, no matter the language or platform.
+It can be an exercise in futility to construct an interface for every contract. In plugin
+development, you want to focus building the perfect wheel for the road being traveled; so to say:
+doing correctly.
+
+Whenever you find a repetitive task, you have found a good specimen for implementation. Each plugin
+is like a cog in whatever machinery you happen to be making. To get the most out of your effort,
+you need to build a standard set of parts particular to your task. Attention to finite detail on the
+interface, anything to achieve the mission in the back-office.
+
+Now you can do back-flips=(backward-compatibility) like a `pro`.
