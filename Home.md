@@ -6,11 +6,11 @@
 
 ### What can I do with hscore?
 
-* Add custom plugins to your coding toolbox.
+* Add custom plugins to your coding toolbox
 * Bring independently-maintained JSON Support to your project
 * Develop a full featured context based logging system with read-back capabilities by using the hscore SmartLog technology
 
-If you need to run some tests with JSON support, this module can be a workarond for the "android mockable" issue.
+If you need to run some tests with JSON support, this module can be a workaround for the "android mockable" issue.
 
 #### I am not developing for Android, or I don't understand this module theory. Can I use the hscore code elsewhere?
 
