@@ -8,7 +8,12 @@
 
 * Add custom plugins to your coding toolbox
 * Bring independently-maintained JSON Support to your project
+* Create serializable components for your applications
+* Maintain backward/forward compatibility using time-proven effective coding techniques
+* Reduce overall project development time
 * Develop a full featured context based logging system with read-back capabilities by using the hscore SmartLog technology
+
+A better question is what can you not do with the software.
 
 If you need to run some tests with JSON support, this module can be a workaround for the "android mockable" issue.
 
