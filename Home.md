@@ -21,7 +21,7 @@ Sure. Use your `java-package-hacking-skills` to obtain a new level of `java-pack
 `[Android Studio v. 2.3.3]`
 
 1. Create an Android Studio Project if you don't have one.
-2. Create a library project: FILE->NEW->NEW MODULE->ANDROID LIBRARY
+2. From within your project, create a new library project: FILE->NEW->NEW MODULE->ANDROID LIBRARY
 
 Enter the library name: `HSUSA Core Library`
 
