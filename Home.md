@@ -2,7 +2,7 @@
 
 ### What is hscore?
 
-`H`ypersoft `S`ytems `Core` Android Module.
+**H**ypersoft **S**ytems **Core** Android Module.
 
 ### What can I do with hscore?
 
@@ -16,7 +16,7 @@ If you need to run some tests with JSON support, this module can be a workarond 
 
 Sure. Use your `java-package-hacking-skills` to obtain a new level of `java-package-hacking-mastery`.
 
-### Getting Started with Android Studio Development using hscore
+### Getting Started with Android Studio Module Development using hscore
 
 `[Android Studio v. 2.3.3]`
 
