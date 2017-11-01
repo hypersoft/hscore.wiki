@@ -24,4 +24,9 @@ is like a cog in whatever machinery you happen to be making. To get the most out
 you need to build a standard set of parts particular to your task. Attention to finite detail on the
 interface, anything to achieve the mission in the back-office.
 
+Q: Driver or Controller?
+A: Both.
+
+What you call the role of your plugin depends on which way the communication is taking place. A primary role of taking input, is a controller by default, but when the controller provides out-bound-feedback in a new process branch, it becomes a driver.
+
 Now you can do back-flips=(backward-compatibility) like a `pro`.
