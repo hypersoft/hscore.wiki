@@ -2,7 +2,7 @@
 
 ### What is hscore?
 
-**H**ypersoft **S**ytems **Core** Android Module.
+**H**ypersoft **S**ytems **Core**[ Android Module].
 
 ### What can I do with hscore?
 
