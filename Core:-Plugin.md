@@ -30,3 +30,7 @@ A: Both.
 What you call the role of your plugin depends on which way the communication is taking place. A primary role of taking input, is a controller by default, but when the controller provides out-bound-feedback in a new process branch, it becomes a driver.
 
 Now you can do back-flips=(backward-compatibility) like a `pro`.
+
+### Time Travel: Spoiler Alert
+
+Eventually, with enough usage, you find all of the pertinent interfaces. A well designed system of interfaces is a syllogistical harmonious compound of mingling components throughout the poly-iso-morph-isms.
